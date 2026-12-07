@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MuseDelas | Mulheres na Ciência</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand-nav">
+    <h1><a href="index.html">MUSE<span>DELAS</span></a></h1>
+    <nav aria-label="Navegação principal">
+      <a href="index.html" aria-current="page" data-pt="Museu" data-en="Museum">Museu</a>
+      <a href="bibliografia.html"  data-pt="Bibliografia" data-en="Bibliography">Bibliografia</a>
+      <a href="sobre.html"  data-pt="Sobre nós" data-en="About us">Sobre nós</a>
+    </nav>
+  </div>
+  <div class="header-right">
+    <small data-pt="CONHEÇA AS MULHERES QUE TRANSFORMARAM A CIÊNCIA" data-en="MEET THE WOMEN WHO TRANSFORMED SCIENCE">CONHEÇA AS MULHERES QUE TRANSFORMARAM A CIÊNCIA</small>
+    <div class="header-tools">
+      <label class="language-control"><span data-pt="Idioma" data-en="Language">Idioma</span>
+        <select id="language-select" aria-label="Idioma"><option value="pt">Português</option><option value="en">English</option></select>
+      </label>
+      <details class="customization-menu">
+        <summary data-pt="Personalizar" data-en="Customize">Personalizar</summary>
+        <div class="customization-panel">
+          <label><span data-pt="Tema" data-en="Theme">Tema</span><select id="theme-select"><option value="original" data-pt="Original" data-en="Original">Original</option><option value="night" data-pt="Noturno" data-en="Dark">Noturno</option><option value="contrast" data-pt="Alto contraste" data-en="High contrast">Alto contraste</option></select></label>
+          <label><span data-pt="Tamanho do texto" data-en="Text size">Tamanho do texto</span><select id="text-size-select"><option value="normal" data-pt="Normal" data-en="Normal">Normal</option><option value="large" data-pt="Grande" data-en="Large">Grande</option></select></label>
+          <label><span data-pt="Tipografia" data-en="Typeface">Tipografia</span><select id="font-select"><option value="default" data-pt="Padrão" data-en="Default">Padrão</option><option value="serif" data-pt="Serifada" data-en="Serif">Serif</option></select></label>
+          <button type="button" id="reset-preferences" data-pt="Restaurar padrão" data-en="Reset defaults">Restaurar padrão</button>
+        </div>
+      </details>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <span class="eyebrow" data-pt="MUSEU VIRTUAL · ACERVO CIENTÍFICO" data-en="VIRTUAL MUSEUM · SCIENTIFIC COLLECTION">MUSEU VIRTUAL · ACERVO CIENTÍFICO</span>
+    <h2 data-pt="Bem-vindo ao MuseDelas" data-en="Welcome to MuseDelas">Bem-vindo ao MuseDelas</h2>
+    <p data-pt="Descubra histórias de mulheres que revolucionaram o conhecimento humano. Explore as salas e conheça suas pesquisas, descobertas e contribuições para a ciência." data-en="Discover the stories of women who revolutionized human knowledge. Explore the galleries and learn about their research, discoveries and contributions to science.">Descubra histórias de mulheres que revolucionaram o conhecimento humano. Explore as salas e conheça suas pesquisas, descobertas e contribuições para a ciência.</p>
+    <div class="stats"><span><strong>06</strong> <span data-pt="salas temáticas" data-en="thematic galleries">salas temáticas</span></span><span><strong>36</strong> <span data-pt="cientistas" data-en="scientists">cientistas</span></span></div>
+  </section>
+  <section id="lobby">
+    <div class="section-heading"><h2 data-pt="Salas de exposição" data-en="Exhibition galleries">Salas de exposição</h2><small data-pt="Escolha uma sala para entrar" data-en="Choose a gallery to enter">Escolha uma sala para entrar</small></div>
+    <div class="rooms" id="rooms"></div>
+  </section>
+  <section id="room-view" aria-live="polite">
+    <button class="back-button" id="back-button" data-pt="← Voltar às salas" data-en="← Back to galleries">← Voltar às salas</button>
+    <a class="room-full-link" id="full-page-link" href="#" data-pt="Página temática completa ↗" data-en="Full thematic page ↗">Página temática completa ↗</a>
+    <div class="room-label" id="room-label"></div><h2 tabindex="-1" id="room-title"></h2><p id="room-description"></p><div class="exhibits" id="exhibits"></div>
+  </section>
+</main>
+<footer data-pt="MuseDelas · Projeto de quatro estudantes do IFSP Caraguatatuba" data-en="MuseDelas · A project by four students from IFSP Caraguatatuba">MuseDelas · Projeto de quatro estudantes do IFSP Caraguatatuba</footer>
+<script src="content.js" defer></script><script src="site.js" defer></script><script src="script.js" defer></script>
+</body></html>

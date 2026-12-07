@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Bibliografia | MuseDelas</title><link rel="stylesheet" href="style.css"></head><body>
+<header>
+  <div class="brand-nav">
+    <h1><a href="index.html">MUSE<span>DELAS</span></a></h1>
+    <nav aria-label="Navegação principal">
+      <a href="index.html"  data-pt="Museu" data-en="Museum">Museu</a>
+      <a href="bibliografia.html" aria-current="page" data-pt="Bibliografia" data-en="Bibliography">Bibliografia</a>
+      <a href="sobre.html"  data-pt="Sobre nós" data-en="About us">Sobre nós</a>
+    </nav>
+  </div>
+  <div class="header-right">
+    <small data-pt="CONHEÇA AS MULHERES QUE TRANSFORMARAM A CIÊNCIA" data-en="MEET THE WOMEN WHO TRANSFORMED SCIENCE">CONHEÇA AS MULHERES QUE TRANSFORMARAM A CIÊNCIA</small>
+    <div class="header-tools">
+      <label class="language-control"><span data-pt="Idioma" data-en="Language">Idioma</span>
+        <select id="language-select" aria-label="Idioma"><option value="pt">Português</option><option value="en">English</option></select>
+      </label>
+      <details class="customization-menu">
+        <summary data-pt="Personalizar" data-en="Customize">Personalizar</summary>
+        <div class="customization-panel">
+          <label><span data-pt="Tema" data-en="Theme">Tema</span><select id="theme-select"><option value="original" data-pt="Original" data-en="Original">Original</option><option value="night" data-pt="Noturno" data-en="Dark">Noturno</option><option value="contrast" data-pt="Alto contraste" data-en="High contrast">Alto contraste</option></select></label>
+          <label><span data-pt="Tamanho do texto" data-en="Text size">Tamanho do texto</span><select id="text-size-select"><option value="normal" data-pt="Normal" data-en="Normal">Normal</option><option value="large" data-pt="Grande" data-en="Large">Grande</option></select></label>
+          <label><span data-pt="Tipografia" data-en="Typeface">Tipografia</span><select id="font-select"><option value="default" data-pt="Padrão" data-en="Default">Padrão</option><option value="serif" data-pt="Serifada" data-en="Serif">Serif</option></select></label>
+          <button type="button" id="reset-preferences" data-pt="Restaurar padrão" data-en="Reset defaults">Restaurar padrão</button>
+        </div>
+      </details>
+    </div>
+  </div>
+</header>
+<main class="about-page">
+  <a class="back-button" href="index.html" data-pt="← Voltar ao museu" data-en="← Back to museum">← Voltar ao museu</a>
+  <section class="hero about-hero"><span class="eyebrow" data-pt="FONTES E LEITURAS" data-en="SOURCES AND FURTHER READING">FONTES E LEITURAS</span><h2 data-pt="Bibliografia" data-en="Bibliography">Bibliografia</h2><p data-pt="Referências utilizadas para apresentar as trajetórias e contribuições das pesquisadoras no MuseDelas. Consulte as fontes para aprofundar cada história." data-en="References used to present the researchers’ lives and contributions in MuseDelas. Visit the sources to explore each story further.">Referências utilizadas para apresentar as trajetórias e contribuições das pesquisadoras no MuseDelas. Consulte as fontes para aprofundar cada história.</p></section>
+  <section class="bibliography-content"><div class="section-heading"><h2 data-pt="Referências por sala" data-en="References by gallery">Referências por sala</h2><small data-pt="36 pesquisadoras · fontes institucionais e acadêmicas" data-en="36 researchers · institutional and academic sources">36 pesquisadoras · fontes institucionais e acadêmicas</small></div><div id="bibliography-list" class="bibliography-list"></div></section>
+</main><footer data-pt="MuseDelas · Projeto de quatro estudantes do IFSP Caraguatatuba" data-en="MuseDelas · A project by four students from IFSP Caraguatatuba">MuseDelas · Projeto de quatro estudantes do IFSP Caraguatatuba</footer><script src="content.js" defer></script><script src="site.js" defer></script><script src="bibliography.js" defer></script></body></html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Astronomia e Espaço | MuseDelas</title><link rel="stylesheet" href="style.css"></head><body data-room="astronomia-espaco">
+<header>
+  <div class="brand-nav">
+    <h1><a href="index.html">MUSE<span>DELAS</span></a></h1>
+    <nav aria-label="Navegação principal">
+      <a href="index.html"  data-pt="Museu" data-en="Museum">Museu</a>
+      <a href="bibliografia.html"  data-pt="Bibliografia" data-en="Bibliography">Bibliografia</a>
+      <a href="sobre.html"  data-pt="Sobre nós" data-en="About us">Sobre nós</a>
+    </nav>
+  </div>
+  <div class="header-right">
+    <small data-pt="CONHEÇA AS MULHERES QUE TRANSFORMARAM A CIÊNCIA" data-en="MEET THE WOMEN WHO TRANSFORMED SCIENCE">CONHEÇA AS MULHERES QUE TRANSFORMARAM A CIÊNCIA</small>
+    <div class="header-tools">
+      <label class="language-control"><span data-pt="Idioma" data-en="Language">Idioma</span>
+        <select id="language-select" aria-label="Idioma"><option value="pt">Português</option><option value="en">English</option></select>
+      </label>
+      <details class="customization-menu">
+        <summary data-pt="Personalizar" data-en="Customize">Personalizar</summary>
+        <div class="customization-panel">
+          <label><span data-pt="Tema" data-en="Theme">Tema</span><select id="theme-select"><option value="original" data-pt="Original" data-en="Original">Original</option><option value="night" data-pt="Noturno" data-en="Dark">Noturno</option><option value="contrast" data-pt="Alto contraste" data-en="High contrast">Alto contraste</option></select></label>
+          <label><span data-pt="Tamanho do texto" data-en="Text size">Tamanho do texto</span><select id="text-size-select"><option value="normal" data-pt="Normal" data-en="Normal">Normal</option><option value="large" data-pt="Grande" data-en="Large">Grande</option></select></label>
+          <label><span data-pt="Tipografia" data-en="Typeface">Tipografia</span><select id="font-select"><option value="default" data-pt="Padrão" data-en="Default">Padrão</option><option value="serif" data-pt="Serifada" data-en="Serif">Serif</option></select></label>
+          <button type="button" id="reset-preferences" data-pt="Restaurar padrão" data-en="Reset defaults">Restaurar padrão</button>
+        </div>
+      </details>
+    </div>
+  </div>
+</header>
+<main class="thematic-page">
+  <a class="back-button" href="index.html" data-pt="← Voltar ao museu" data-en="← Back to museum">← Voltar ao museu</a>
+  <section class="hero thematic-hero"><span class="eyebrow" data-pt="SALA TEMÁTICA · MUSEDELAS" data-en="THEMATIC GALLERY · MUSEDELAS">SALA TEMÁTICA · MUSEDELAS</span><h2 id="thematic-title">Astronomia e Espaço</h2><p id="thematic-description">Mulheres que ajudaram a desvendar as estrelas, as galáxias e o cosmos.</p><div class="stats"><span><strong>06</strong> <span data-pt="pesquisadoras em destaque" data-en="featured researchers">pesquisadoras em destaque</span></span><span data-pt="Biografias e contribuições" data-en="Biographies and contributions">Biografias e contribuições</span></div></section>
+  <section><div class="section-heading"><h2 data-pt="Pesquisadoras em destaque" data-en="Featured researchers">Pesquisadoras em destaque</h2><small data-pt="Conheça suas trajetórias e descobertas" data-en="Explore their lives and discoveries">Conheça suas trajetórias e descobertas</small></div><div id="thematic-exhibits" class="exhibits thematic-exhibits"></div></section>
+</main><footer data-pt="MuseDelas · Projeto de quatro estudantes do IFSP Caraguatatuba" data-en="MuseDelas · A project by four students from IFSP Caraguatatuba">MuseDelas · Projeto de quatro estudantes do IFSP Caraguatatuba</footer>
+<script src="content.js" defer></script><script src="site.js" defer></script><script src="room-page.js" defer></script>
+</body></html>
